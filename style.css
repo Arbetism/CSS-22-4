@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-color: #0a0a0a;
+    --secondary-color: #f5eeee;
+    --accent-color: #ff6347;
+    --font-primary: 'Merriweather', serif;
+    --font-secondary: 'Montserrat', sans-serif;
+    --heading-color: #333333;
+    --body-color: #666666;
+    --heading-font-size: 2.5rem;
+    --body-font-size: 1rem;
+    --general-padding: 20px;
+}
+a{
+    text-decoration: none;
+    color: var(--primary-color);font-family: var(--font-secondary);
+    
+}
+h1, h2, h3, h4, h5, h6{
+    font-family: var(--font-primary);
+    color: var(--heading-color);
+    font-size: var(--heading-font-size);
+}
+
+p, span, li{
+    font-family: var(--font-secondary);
+    color: var(--body-color);
+    font-size: var(--body-font-size);
+}
+ .btn {
+    padding: 10px 20px
+    transition; background-color: 0.3s; 
+    border: none;
+ 
+    }
+
+    .btn-primary{
+        background-color: var(--primary-color);
+    }
+
+    .btn-Secondary{
+        background-color: var(--secondary-color);
+    }
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: var(--secondary-color);
+    position: relative;
+
+}
+
+header {
+    width: 100%;
+    display: flex;
+    background-color: #f5eeee;
+    padding: 10px 10px;
+    position: static;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 2px 2px 5px rgba(226, 22, 22, 0.1);
+    
+}
+
+header h1 {
+
+    font-size: 25px;
+    color: var(--primary-color);
+}
+.link-btn {
+    display: flex;
+    align-items: center;
+  justify-items: ;
+    gap: 20px;
+}
+
+.link-btn nav{
+
+}
+
+/* Hero Section Style*/
+
+.hero-section {
+    width: 100;
+    height: 100vh;
+    background-image: url(Gemini_Generated_Image_qq2v79qq2v79qq2v.png);
+    align-items: center;
+    padding: 0%;
+    color: #f5eeee;
+    overflow: hidden;
+}
+ .hero-section::before{
+    content: "";
+    position: absolute;
+    inset:0;
+    background: linear-gradient(
+        
+
+    );
+
+ }
+
+
+
+/*  Responsive */
+
+@media (min-width: 500px) {
+    
+    .link-btn nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+}
